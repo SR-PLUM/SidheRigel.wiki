@@ -4,4 +4,4 @@ Dev Diary for SidheRigel
 
 ## Develop Proposal
 
-* Develop Convention
+* [Develop Convention](https://github.com/SR-PLUM/SidheRigel/wiki/Development-Convention)
